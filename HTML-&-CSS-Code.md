@@ -1,5 +1,5 @@
 # What is HTML?
 
-<a href="What-tools-do-we-use.md"> # What tools do we use? </a>
+# What tools do we use?
 
 # Let's get started!
